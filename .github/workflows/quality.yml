@@ -29,4 +29,4 @@ jobs:
           flags: python-logica
           name: python-logica
           use_oidc: true
-          fail_ci_if_error: false
+          fail_ci_if_error: true

@@ -23,7 +23,7 @@ jobs:
       - name: Executar testes com cobertura
         run: coverage run --source=valida -m unittest discover -s tests -v && coverage xml -o coverage.xml
       - name: Publicar cobertura no Codecov
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v7
         with:
           files: ./coverage.xml
           flags: python-logica

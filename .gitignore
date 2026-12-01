@@ -6,3 +6,9 @@ logins.txt
 !.env.example
 __pycache__/
 *.pyc
+
+# Artefatos Python e cobertura
+__pycache__/
+*.py[cod]
+.coverage
+coverage.xml

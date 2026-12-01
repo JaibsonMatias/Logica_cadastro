@@ -1,0 +1,4 @@
+Relatorios de Clientes
+A loja possui clientes cadastrados.
+1. cliente_exemplo
+São Paulo, 01/01/2024.

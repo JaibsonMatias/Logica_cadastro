@@ -1,0 +1,6 @@
+Nome: cliente_exemplo
+Login: usuario_exemplo
+Senha: use_variavel_de_ambiente
+Email: email@example.com
+Telefone: (11) 00000-0000
+Endereco: preenchido somente em ambiente local

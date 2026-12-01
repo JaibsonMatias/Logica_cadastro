@@ -1,0 +1,8 @@
+# Dados locais e credenciais nunca devem ser versionados
+dados.txt
+logins.txt
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc

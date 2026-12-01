@@ -1,11 +1,14 @@
+import ast
+import os
+import subprocess
 import valida
 import datetime
-import os
 
 
 # função para limpar o terminal
 def limparTerminal():
-    return os.system('cls' if os.name == 'nt' else 'clear')
+    comando = 'cls' if os.name == 'nt' else 'clear'
+    return subprocess.run([comando], check=False)
 
 
 # função para criar uma barra de traços
@@ -84,7 +87,7 @@ def mostrarDados():
             criarBarra()
             for percorre in range(len(valores)):
                 if valores[percorre].split(':')[0] == 'Endereco':
-                    dictEndereco = eval(valores[percorre].split('Endereco:')[1])
+                    dictEndereco = ast.literal_eval(valores[percorre].split('Endereco:')[1])
                     for chave in dictEndereco:
                         print(f'{chave}: {dictEndereco[chave]}')
                 else:
